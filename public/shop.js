@@ -9,6 +9,9 @@
   const bagStatus = document.querySelector("#bag-status");
   const bagItems = document.querySelector("#bag-items");
   const clearBag = document.querySelector("#clear-bag");
+  const futureOutcomeForm = document.querySelector("#future-outcome-form");
+  const futureOutcomeInput = document.querySelector("#human-outcome");
+  const futureOutcomePrompt = document.querySelector("#future-outcome-prompt");
   const sizes = ["S", "M", "L", "XL"];
   const bag = [];
 
@@ -24,6 +27,20 @@
       bagItems.append(item);
     });
   };
+
+  futureOutcomeForm?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const outcome = futureOutcomeInput.value.trim();
+    futureOutcomePrompt.hidden = false;
+    if (!outcome) {
+      futureOutcomePrompt.textContent =
+        "Add an outcome in your own words to get a related reflection question.";
+      futureOutcomeInput.focus();
+      return;
+    }
+
+    futureOutcomePrompt.textContent = `You named “${outcome}.” Why does this outcome matter to you, and what might you learn or contribute to help move toward it?`;
+  });
 
   form.addEventListener("submit", (event) => {
     event.preventDefault();

@@ -5,35 +5,35 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="An unfinished, neutral T-shirt storefront for the IS117 Brand Studio. Build a brand through deliberate, visible design choices."
+      content="Tech-shirt: for every path into AI design, and every step toward a future where people and AI work together."
     />
-    <title>Your Brand — neutral storefront starter</title>
+    <title>Tech-shirt — Find your path in AI</title>
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="styles.css" />
     <script src="shop.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-    <aside class="starter-notice" aria-label="Starter information">
+    <aside class="starter-notice" aria-label="Brand purpose">
       <span
-        ><strong>Unfinished by design.</strong> This is a neutral teaching
-        starter. Replace its identity after your brand decisions.</span
+        ><strong>For every path into AI design,</strong> and every step toward a
+        future where people and AI work together.</span
       >
       <a href="studio.html"
-        >Enter the studio <span aria-hidden="true">↗</span></a
+        >Explore the idea <span aria-hidden="true">↗</span></a
       >
     </aside>
     <header class="site-header wrap">
       <a
         class="brand-link"
         href="index.html"
-        aria-label="Your Brand storefront home"
+        aria-label="Tech-shirt storefront home"
         ><img
           class="wordmark"
           src="assets/wordmark.svg"
-          alt="Neutral starter wordmark"
-          width="175"
-          height="26"
+          alt="Tech-shirt branching route wordmark"
+          width="158"
+          height="32"
       /></a>
       <nav class="main-nav" aria-label="Main navigation">
         <a class="nav-link" href="index.html" aria-current="page">Shop</a>
@@ -51,7 +51,7 @@
       <section class="product-section wrap" aria-labelledby="product-title">
         <div class="product-visual">
           <div class="visual-label">
-            <span>001 / The starting point</span><span>Unbranded</span>
+            <span>TECH-SHIRT / START ANYWHERE</span><span>Unbranded</span>
           </div>
           <img
             class="shirt-image"
@@ -62,22 +62,41 @@
             fetchpriority="high"
           />
           <div class="image-caption">
-            <span>One product. Room for your point of view.</span
+            <span>A starting point for your point of view.</span
             ><span aria-hidden="true">↙</span>
           </div>
         </div>
         <div class="product-information">
           <p class="eyebrow">
-            <span class="status-dot" aria-hidden="true"></span> Neutral product
-            / demo only
+            <span class="status-dot" aria-hidden="true"></span> THE EXPLORER /
+            START ANYWHERE
           </p>
-          <h1 id="product-title">The white<br />T-shirt.</h1>
-          <p class="product-intro">A plain shirt. A place to begin.</p>
+          <h1 id="product-title">
+            Look like you're virtually part of the
+            <span class="title-accent">Tech-industry.</span>
+          </h1>
+          <p class="product-intro">
+            For every path into AI design, and every step toward a future where
+            people and AI work together.
+          </p>
           <p class="muted product-description">
-            This starter has a working product page and room for a brand. Its
-            audience, personality, message, and visual direction are still yours
-            to decide.
+            A white T-shirt as a starting point for your own path through
+            technology and AI.
           </p>
+          <aside
+            class="interview-tip"
+            id="interview-tip"
+            aria-labelledby="interview-tip-title"
+          >
+            <p class="eyebrow">A free interview tip</p>
+            <h2 id="interview-tip-title">
+              Connect your AI interest to a human outcome.
+            </h2>
+            <p class="tip-copy">
+              In an interview, name one problem you hope AI could help people
+              solve and why that outcome matters to you.
+            </p>
+          </aside>
           <div class="price-row">
             <p class="price">$28 <span>USD</span></p>
             <span class="micro-label">Fictional demo price</span>
@@ -129,13 +148,57 @@
             </div>
             <div>
               <dt>Brand identity</dt>
-              <dd>Not decided yet</dd>
+              <dd>Tech-shirt</dd>
             </div>
             <div>
               <dt>Product claims</dt>
               <dd>None supplied</dd>
             </div>
           </dl>
+        </div>
+      </section>
+
+      <section
+        class="future-outcome-section wrap"
+        aria-labelledby="future-outcome-title"
+      >
+        <div>
+          <p class="eyebrow">OPTIONAL / YOUR NEXT STEP</p>
+          <h2 id="future-outcome-title">
+            What future do you want AI to help build?
+          </h2>
+          <p class="future-outcome-description">
+            There are many human outcomes to work toward. Name one in your own
+            words; nothing is saved or sent, and it clears when the page
+            reloads.
+          </p>
+        </div>
+        <div>
+          <form id="future-outcome-form" class="future-outcome-form">
+            <label for="human-outcome">A human outcome you care about</label>
+            <textarea
+              id="human-outcome"
+              name="human-outcome"
+              maxlength="140"
+              rows="3"
+              placeholder="e.g., make learning easier to access"
+              aria-describedby="outcome-help"
+            ></textarea>
+            <p id="outcome-help" class="field-help">
+              This optional reflection is only used to shape the question below.
+            </p>
+            <button class="button button-secondary" type="submit">
+              Get a follow-up prompt <span aria-hidden="true">↗</span>
+            </button>
+          </form>
+          <p
+            id="future-outcome-prompt"
+            class="future-outcome-prompt"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+            hidden
+          ></p>
         </div>
       </section>
 
@@ -169,16 +232,15 @@
       </section>
 
       <section class="starter-next wrap" aria-labelledby="next-title">
-        <p class="eyebrow">For the person building this site</p>
-        <h2 id="next-title">The shirt stays.<br />The story is your work.</h2>
+        <p class="eyebrow">Every route opens a question</p>
+        <h2 id="next-title">Where could people and AI go together?</h2>
         <div>
           <p>
-            Choose who this is for, decide what the brand should express, and
-            make those choices visible. Keep the storefront and its
-            <a href="styleguide.html">live style guide</a> in sync.
+            AI is being shaped along many paths. Tech-shirt is for people
+            curious about how to make those paths more useful to humanity.
           </p>
-          <a class="button button-secondary" href="studio.html"
-            >See the studio brief <span aria-hidden="true">↗</span></a
+          <a class="button button-secondary" href="styleguide.html"
+            >See how this identity is made <span aria-hidden="true">↗</span></a
           >
         </div>
       </section>
@@ -186,8 +248,7 @@
 
     <footer class="site-footer wrap">
       <p>
-        IS117 Brand Studio <span class="footer-separator"> / </span> Neutral
-        starter
+        IS117 Brand Studio <span class="footer-separator"> / </span> Tech-shirt
       </p>
       <p class="footer-tagline">Fictional product. Real design decisions.</p>
       <a href="https://github.com/kaw393939/is117-brand-studio#readme"

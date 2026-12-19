@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Modernist hero exploration for Tech-shirt using the same proposed copy as its paired preview."
+    />
+    <title>Tech-shirt — modernist hero exploration</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #17191b;
+        background: #e9e4d9;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+      }
+      a {
+        color: inherit;
+      }
+      a:focus-visible {
+        outline: 3px solid #b3261e;
+        outline-offset: 4px;
+      }
+      .topline {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 1rem max(1.25rem, calc((100vw - 76rem) / 2));
+        border-bottom: 1px solid #b9b3a8;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+      .topline a {
+        text-decoration: none;
+      }
+      .hero {
+        display: grid;
+        width: min(100% - 2.5rem, 76rem);
+        min-height: min(43rem, calc(100svh - 4.5rem));
+        grid-template-columns: minmax(0, 1.1fr) minmax(18rem, 0.9fr);
+        align-items: center;
+        gap: clamp(1.5rem, 4vw, 4rem);
+        margin: 0 auto;
+        padding: 3rem 0;
+      }
+      .copy {
+        position: relative;
+        padding: clamp(1.5rem, 4vw, 3.25rem) 0;
+      }
+      .index {
+        display: inline-grid;
+        width: 3.6rem;
+        aspect-ratio: 1;
+        place-items: center;
+        margin-bottom: 1.5rem;
+        border-radius: 50%;
+        background: #b3261e;
+        color: #fff;
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+      }
+      .eyebrow {
+        margin: 0 0 0.8rem;
+        color: #5a574f;
+        font-size: 0.73rem;
+        font-weight: 700;
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+      }
+      h1 {
+        max-width: 11ch;
+        margin: 0;
+        font-size: clamp(3rem, 6.2vw, 6.6rem);
+        line-height: 0.92;
+        letter-spacing: -0.075em;
+      }
+      .support {
+        max-width: 36rem;
+        margin: 1.5rem 0 2rem;
+        color: #45443f;
+        font-size: clamp(1rem, 1.5vw, 1.18rem);
+        line-height: 1.6;
+      }
+      .action {
+        display: inline-flex;
+        min-height: 3.25rem;
+        align-items: center;
+        gap: 1.25rem;
+        padding: 0.85rem 1.1rem;
+        border: 2px solid #17191b;
+        background: #17191b;
+        color: #fff;
+        font-size: 0.88rem;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      .shirt-panel {
+        display: grid;
+        min-height: 27rem;
+        align-content: center;
+        justify-items: center;
+        padding: clamp(1rem, 3vw, 2.5rem);
+        border: 1px solid #b9b3a8;
+        background: #f6f3ed;
+      }
+      .shirt-note {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        gap: 1rem;
+        color: #56534c;
+        font-size: 0.65rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+      .shirt {
+        display: block;
+        width: min(100%, 22rem);
+        height: auto;
+      }
+      .shirt-caption {
+        width: 100%;
+        margin: 0.8rem 0 0;
+        color: #56534c;
+        font-size: 0.72rem;
+      }
+      .annotations {
+        width: min(100% - 2.5rem, 76rem);
+        margin: 0 auto 3rem;
+        padding: 1.5rem;
+        border-top: 4px solid #b3261e;
+        background: #f6f3ed;
+      }
+      .annotations h2 {
+        margin: 0 0 1rem;
+        font-size: 1.25rem;
+      }
+      .annotation-grid {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr 1fr;
+        gap: 1.5rem;
+      }
+      .annotations h3 {
+        margin: 0 0 0.5rem;
+        font-size: 0.75rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      .annotations p {
+        margin: 0;
+        color: #45443f;
+        font-size: 0.88rem;
+        line-height: 1.55;
+      }
+      .annotations a {
+        text-decoration-thickness: 1px;
+        text-underline-offset: 0.16em;
+      }
+      @media (max-width: 44rem) {
+        .topline {
+          align-items: flex-start;
+        }
+        .hero {
+          min-height: auto;
+          grid-template-columns: 1fr;
+          gap: 1.5rem;
+          padding: 2.5rem 0;
+        }
+        h1 {
+          max-width: 12ch;
+          font-size: clamp(3rem, 12vw, 5.2rem);
+        }
+        .shirt-panel {
+          min-height: 20rem;
+        }
+        .shirt {
+          width: min(78vw, 19rem);
+        }
+        .annotation-grid {
+          grid-template-columns: 1fr;
+          gap: 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topline">
+      <a href="index.html">Tech-shirt / Visual explorations</a>
+      <a href="postmodernist.html">Next direction →</a>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="copy">
+          <span class="index" aria-hidden="true">01</span>
+          <p class="eyebrow">An open path into AI design</p>
+          <h1 id="hero-title">
+            Look like you're virtually part of the Tech-industry.
+          </h1>
+          <p class="support">
+            For every path into AI design, and every step toward a future where
+            people and AI work together.
+          </p>
+          <a class="action" href="../index.html#product-form"
+            >Choose your size <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <div class="shirt-panel">
+          <div class="shirt-note">
+            <span>One product / one idea</span><span>White / demo</span>
+          </div>
+          <img
+            class="shirt"
+            src="../assets/white-shirt.svg"
+            alt="Plain white, unbranded short-sleeved T-shirt"
+            width="800"
+            height="880"
+          />
+          <p class="shirt-caption">
+            The same white T-shirt appears in both directions.
+          </p>
+        </div>
+      </section>
+
+      <aside class="annotations" aria-labelledby="annotation-title">
+        <h2 id="annotation-title">Direction A / Modernist exploration</h2>
+        <div class="annotation-grid">
+          <div>
+            <h3>Reference</h3>
+            <p>
+              <a href="https://www.moma.org/collection/works/5101"
+                >Herbert Bayer,
+                <em>Architektur Lichtbilder Vortrag Professor Hans Poelzig</em>,
+                1926</a
+              >. Letterpress poster, Bauhausdruck; MoMA identifies its
+              sans-serif uppercase type, underlying grid, and asymmetrical
+              composition.
+            </p>
+          </div>
+          <div>
+            <h3>Choices and intended effect</h3>
+            <p>
+              Asymmetrical type grid, restrained ink-and-paper palette, and one
+              red numbered circle. The strong hierarchy may make the AI-design
+              message feel deliberate and technically confident.
+            </p>
+          </div>
+          <div>
+            <h3>Risk</h3>
+            <p>
+              The rigid grid and formal tone could feel institutional or distant
+              from the friendly, exploratory wearer the brand describes.
+            </p>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </body>
+</html>

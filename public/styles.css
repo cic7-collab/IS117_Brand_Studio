@@ -1,12 +1,13 @@
 /* Shared brand tokens. Change these after you agree on your brand direction.
    Both the storefront and the live style guide use this file. */
 :root {
-  --color-paper: #f6f5f0;
-  --color-ink: #171a18;
-  --color-muted: #5a615b;
-  --color-line: #d1d5cc;
-  --color-accent: #e3ef56;
-  --color-soft: #e8eae1;
+  --color-paper: #f7f6f2;
+  --color-ink: #17191b;
+  --color-muted: #555c63;
+  --color-line: #d5d8d8;
+  --color-accent: #f2cf4a;
+  --color-soft: #e9eceb;
+  --color-offset: #dc6657;
   --color-white: #fff;
   --color-danger: #992e28;
   --font-body:
@@ -307,6 +308,18 @@ p + p {
 
 .product-information h1 {
   margin-top: 1.6rem;
+  max-width: 13ch;
+  font-size: clamp(3.1rem, 5.4vw, 5.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.065em;
+  text-wrap: balance;
+}
+
+.title-accent {
+  text-decoration: underline;
+  text-decoration-color: var(--color-offset);
+  text-decoration-thickness: 0.1em;
+  text-underline-offset: 0.12em;
 }
 
 .product-intro {
@@ -316,10 +329,42 @@ p + p {
   letter-spacing: -0.025em;
 }
 
+.product-information .product-intro {
+  margin-top: 1.2rem;
+  padding: 1.2rem 1.35rem;
+  background: var(--color-accent);
+  color: var(--color-ink);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.55;
+  max-width: 34rem;
+}
+
 .product-description {
   margin-top: 0.6rem;
   font-size: 0.88rem;
   max-width: 430px;
+}
+
+.interview-tip {
+  max-width: 430px;
+  margin-top: 1.25rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--color-line);
+}
+
+.interview-tip h2 {
+  margin-top: 0.35rem;
+  font-size: 1rem;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+}
+
+.tip-copy {
+  margin-top: 0.35rem;
+  color: var(--color-muted);
+  font-size: 0.82rem;
+  line-height: 1.55;
 }
 
 .price-row {
@@ -515,6 +560,67 @@ legend {
   padding-block: 3rem;
 }
 
+.future-outcome-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: start;
+  border-top: 1px solid var(--color-line);
+  padding-block: 3rem;
+}
+
+.future-outcome-section h2 {
+  max-width: 15ch;
+  margin-top: 0.8rem;
+  font-size: clamp(2rem, 3.3vw, 3.5rem);
+}
+
+.future-outcome-description {
+  max-width: 38rem;
+  margin-top: 0.8rem;
+  color: var(--color-muted);
+  font-size: 0.88rem;
+}
+
+.future-outcome-form {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.future-outcome-form label {
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.future-outcome-form textarea {
+  width: 100%;
+  min-height: 7rem;
+  padding: 0.85rem;
+  border: 1px solid var(--color-line);
+  border-radius: 0;
+  background: transparent;
+  color: var(--color-ink);
+  resize: vertical;
+}
+
+.future-outcome-form textarea:focus-visible {
+  outline: 3px solid var(--color-ink);
+  outline-offset: 3px;
+}
+
+.future-outcome-form .button {
+  justify-self: start;
+  margin-top: 0.35rem;
+}
+
+.future-outcome-prompt {
+  margin-top: 1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--color-line);
+  font-size: 0.9rem;
+  font-weight: 550;
+}
+
 .bag-section h2 {
   margin-top: 0.6rem;
   font-size: clamp(2rem, 3vw, 3rem);
@@ -619,12 +725,18 @@ legend {
   gap: 1.3rem 4rem;
 }
 
-.page-hero > .eyebrow {
-  grid-column: 1 / -1;
+.page-hero h1 {
+  text-wrap: balance;
+  font-size: clamp(3.5rem, 6.8vw, 7.3rem);
 }
 
-.page-hero h1 {
-  font-size: clamp(3.5rem, 6.8vw, 7.3rem);
+.logo-mono {
+  width: 158px;
+  filter: none;
+}
+
+.page-hero > .eyebrow {
+  grid-column: 1 / -1;
 }
 
 .page-hero .hero-summary {
@@ -763,13 +875,8 @@ legend {
 }
 
 .logo-small {
-  width: 110px;
+  width: 158px;
   height: auto;
-}
-
-.logo-mono {
-  width: 190px;
-  filter: brightness(0);
 }
 
 .logo-variant p,
@@ -1074,7 +1181,7 @@ legend {
   }
 
   .product-information h1 {
-    font-size: clamp(4.2rem, 13vw, 7rem);
+    font-size: clamp(3rem, 10vw, 4.8rem);
     margin-top: 1rem;
   }
 
@@ -1095,6 +1202,16 @@ legend {
     grid-template-columns: 1fr;
     gap: 1.3rem;
     padding-block: 2rem;
+  }
+
+  .future-outcome-section {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding-block: 2.2rem;
+  }
+
+  .future-outcome-section h2 {
+    font-size: clamp(2rem, 8vw, 3rem);
   }
 
   .bag-section h2 {
@@ -1203,6 +1320,12 @@ legend {
 }
 
 @media (width <= 420px) {
+  .product-visual {
+    width: 100vw;
+    max-width: none;
+    margin-inline: calc(50% - 50vw);
+  }
+
   .starter-notice {
     align-items: start;
     flex-direction: column;

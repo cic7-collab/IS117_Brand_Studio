@@ -6,10 +6,10 @@ This is the durable agreement between the learner and agent. Keep it concise and
 
 ## Current stage
 
-- Stage: Baseline ready to try; brand decisions pending.
+- Stage: Brand slice implemented locally; first impression, keyboard, and narrow-screen feedback collected.
 - Current feature: `BRAND-001` — first branded storefront and live style guide.
-- Status: Pending learner scope agreement.
-- Next small decision: Confirm the first slice after trying the neutral storefront.
+- Status: Scope, audience hypotheses, brief, revised postmodernist direction, kept SVG logo, both persuasion applications, and responsive shirt image adjustment are recorded. The learner reports that the storefront fits an aspiring AI Designer, that the shirt image feels more prominent at phone width, and describes keyboard focus and the skip link. The learner says the style guide matches the storefront and the studio overview feels consistent with both. Project-wide formatting and lint pass. The combined `npm run check` stopped in the server suite because Windows denied a temporary symlink in the sandbox; `npm test` passed 7/7 and `npm run test:e2e` passed 10/10 when run with the required permissions.
+- Next small step: Learner to review [PR #2](https://github.com/cic7-collab/IS117_Brand_Studio/pull/2) and decide whether to merge BRAND-001 into `main`.
 
 ## Product boundary
 
@@ -19,24 +19,24 @@ The product is the same white T-shirt throughout the comparison. The baseline of
 
 The primary need guides the page. Give the secondary card one contrasting need to check that same page; keep both cards brief.
 
-| Tiny card                             | Primary audience          | Secondary audience        |
-| ------------------------------------- | ------------------------- | ------------------------- |
-| Person in a concrete situation        | Not chosen yet            | Not chosen yet            |
-| Goal or meaning they seek             | Not chosen yet            | Not chosen yet            |
-| Concern before choosing               | Not chosen yet            | Not chosen yet            |
-| What the page should help them decide | Not chosen yet            | Not chosen yet            |
-| Evidence or assumption                | Assumption; not validated | Assumption; not validated |
+| Tiny card                             | Primary audience                                                                                                                                                                                                                                       | Secondary audience                                                                                    |
+| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------- |
+| Person in a concrete situation        | People preparing for an interview for an Artificial Intelligence Designer career                                                                                                                                                                       | Frequent computer user who would wear it to show friends they are a computer person                   |
+| Goal or meaning they seek             | Wants to signal good computing skills and AI awareness, and a desire to help build a future where humanity works with AI regardless of society's view; later clarified that they want to improve AI for a purpose that does not feel malicious to them | Show friends how much of a computer person they are                                                   |
+| Concern before choosing               | Worries an interviewer may read the shirt as overreliance on technology and AI                                                                                                                                                                         | Not yet stated                                                                                        |
+| What the page should help them decide | Whether AI can work with humanity rather than against it; whether an AI Designer could wear this shirt; and how a tech company such as OpenAI might view it. These are visitor questions, not claims about company views or endorsement.               | Whether this shirt communicates their computer-person identity to friends (inferred from stated goal) |
+| Evidence or assumption                | Learner-selected hypothesis; not validated                                                                                                                                                                                                             | Learner-stated hypothesis; not validated                                                              |
 
 ## Early brand brief
 
-| Decision                                 | Agreement      |
-| ---------------------------------------- | -------------- |
-| Brand name                               | Not chosen yet |
-| One-sentence promise                     | Not chosen yet |
-| Primary archetype: the brand's character | Not chosen yet |
-| Three voice traits                       | Not chosen yet |
-| One example line in this voice           | Not chosen yet |
-| Learner's predicted audience effect      | Not chosen yet |
+| Decision                                 | Agreement                                                                                                                                                                            |
+| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Brand name                               | Tech-shirt                                                                                                                                                                           |
+| One-sentence promise                     | “Look like you're virtually part of the Tech-industry” to the wearer                                                                                                                 |
+| Primary archetype: the brand's character | Explorer. The learner says designing AI and using computers have multiple paths, like an adventure, and wants wearers to feel that possibility regardless of where their path leads. |
+| Three voice traits                       | Thought-provoking, encouraging, and friendly to wearers                                                                                                                              |
+| One example line in this voice           | Not chosen yet                                                                                                                                                                       |
+| Learner's predicted audience effect      | Predicts the direction will show interview candidates how much they want to improve AI and make it friendlier to humanity; this is a prediction, not tested audience feedback.       |
 
 ## Visual decision
 
@@ -44,25 +44,25 @@ Compare two small hero previews before building the whole page. Hold the product
 
 A simple original SVG wordmark is enough. Show small-size and one-color presentations; they may use the same asset when it works.
 
-| Item                                              | Agreement or evidence |
-| ------------------------------------------------- | --------------------- |
-| Shared headline / support / action                | Not chosen yet        |
-| Modernist preview, reference, and annotations     | Not chosen yet        |
-| Postmodernist preview, reference, and annotations | Not chosen yet        |
-| Chosen direction and reason                       | Not chosen yet        |
-| Original SVG logo                                 | Not chosen yet        |
-| Monochrome and small-size variants                | Not chosen yet        |
-| Logo review at actual use size                    | Not checked yet       |
-| Shared palette, typography, spacing, and assets   | Not chosen yet        |
+| Item                                              | Agreement or evidence                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Shared headline / support / action                | Headline: “Look like you're virtually part of the Tech-industry.” Supporting copy: “For every path into AI design, and every step toward a future where people and AI work together.” Action: “Choose your size.” Headline punctuation, supporting copy, and action are AI-drafted; open to revision.                                                                                                                                                                                                                                       |
+| Modernist preview, reference, and annotations     | [Preview](public/explorations/modernist.html): Herbert Bayer, _Architektur Lichtbilder Vortrag Professor Hans Poelzig_ (1926), MoMA: https://www.moma.org/collection/works/5101. Uses an asymmetrical type grid, restrained ink-and-paper palette, and a red numbered circle; intended to feel deliberate and technically confident. Risk: could feel institutional or distant.                                                                                                                                                             |
+| Postmodernist preview, reference, and annotations | [Preview](public/explorations/postmodernist.html): April Greiman, _Your Turn, My Turn, PDC 3, 3-D Poster_ (1983), Cooper Hewitt: https://www.cooperhewitt.org/design-topics/women-in-design/april-greiman/. Revised after learner feedback that competing layers looked overwhelming and too playful: now uses one yellow color field and one coral offset headline layer. Intended effect: preserve experimentation with more room for the message. Remaining risk: bright color and offset type may still feel informal for an interview. |
+| Chosen direction and reason                       | Learner chose the revised postmodernist direction. They pointed to the support sentence in its own color box and expect it to be among the first things visitors see, communicating the purpose of people and AI working together. This is the learner's design expectation, not measured visitor behavior.                                                                                                                                                                                                                                 |
+| Original SVG logo                                 | Learner chose to keep the AI-drafted branching-route wordmark at [SVG](public/explorations/tech-shirt-route-wordmark-proposal.svg) and [preview page](public/explorations/logo-proposal.html). Revised with a bold dark roundel and light route lines after learner feedback that the computer-node symbol should stand out. After the route/adventure idea was described, learner said the varying paths signal the massive potential of AI to an interviewer.                                                                             |
+| Monochrome and small-size variants                | One-color black artwork shown at 158×32 navigation size and enlarged to 316×64 in the preview.                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| Logo review at actual use size                    | Revised roundel treatment was inspected in the browser at 158×32 and enlarged to 316×64; the learner chose to keep it. Remaining risk: the branching-node symbol may feel generic; distinctiveness is not established.                                                                                                                                                                                                                                                                                                                      |
+| Shared palette, typography, spacing, and assets   | AI-drafted local implementation proposal: paper `#f7f6f2`, ink `#17191b`, yellow `#f2cf4a`, soft gray `#e9eceb`, muted text `#555c63`; shared system sans and monospace. The same CSS variables and SVG are used on both pages. Palette is not yet a learner-selected decision.                                                                                                                                                                                                                                                             |
 
 ## Ethical persuasion
 
 Choose two applications that help the visitor make a voluntary, informed decision. Record their real implementation and mechanism rather than a principle name alone. Required size selection or validation alone does not establish consistency. Do not invent social proof, scarcity, authority, or product facts.
 
-| Principle      | Actual copy or interaction | Visitor benefit / factual support |
-| -------------- | -------------------------- | --------------------------------- |
-| Not chosen yet | Not chosen yet             | Not chosen yet                    |
-| Not chosen yet | Not chosen yet             | Not chosen yet                    |
+| Principle                                       | Actual copy or interaction                                                                                                                                                | Visitor benefit / factual support                                                                                                                                                                                                                             |
+| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Reciprocity (first application)                 | AI-drafted optional free interview tip: “In an interview, name one problem you hope AI could help people solve and why that outcome matters to you.”                      | Gives candidates a useful way to connect their interest to a human outcome without purchase, sign-up, response, or claims about the shirt. Learner chose this because everyone has their own reasons and it could be part of a future they want to build.     |
+| Commitment and consistency (second application) | Optional open response: visitors name a human outcome AI could support, then receive a follow-up asking why it matters and what they might learn or contribute toward it. | The visitor chooses their own outcome and can skip the reflection; the related prompt builds on that voluntary choice. Nothing is saved or sent. The learner approved this because many human outcomes can give people different reasons for using the brand. |
 
 ## BRAND-001 — first branded storefront and live style guide
 
@@ -70,9 +70,9 @@ Choose two applications that help the visitor make a voluntary, informed decisio
 
 Keep when:
 
-- The learner has chosen the audience hypotheses, brief, visual direction, and logo; the page visibly expresses those choices.
+- The learner has chosen the audience hypotheses, brief, visual direction, and SVG logo with an explanation.
 - Two annotated hero directions compare modernist/postmodernist thinking with the same content and real source links.
-- The selected SVG logo works at small size and in one color; the presentations may share one asset.
+- The kept SVG logo is applied at actual navigation size and in a one-color presentation; the storefront and style guide share the asset.
 - The storefront and live style guide share CSS variables, typography, components, and assets; they do not drift into separate identities.
 - Two ethical persuasion applications are visible and their claims are supportable.
 - Prepared checks pass, the agent has reviewed the slice and discussed one actual check, and the learner has reported a browser impression plus keyboard/mobile observations.
@@ -82,9 +82,9 @@ Keep when:
 
 Write a short result and link only evidence that exists. A passing browser check is evidence for its assertions, not customer research or proof of full accessibility.
 
-| Spec ID   | Files           | Issue / PR      | Actual checks and observations            |
-| --------- | --------------- | --------------- | ----------------------------------------- |
-| BRAND-001 | Not changed yet | Not created yet | Not run yet; learner observations pending |
+| Spec ID   | Files                                                                                                                            | Issue / PR                                                                                                                                | Actual checks and observations                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| --------- | -------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| BRAND-001 | [Hero explorations](public/explorations/index.html), [storefront](public/index.html), [live style guide](public/styleguide.html) | [Issue #1](https://github.com/cic7-collab/IS117_Brand_Studio/issues/1), [PR #2](https://github.com/cic7-collab/IS117_Brand_Studio/pull/2) | `npm ci` succeeded earlier. `npm run format` and `npm run lint` pass. Combined `npm run check` stopped in the server suite because Windows denied a temporary symlink in the sandbox; separately, `npm test` passes 7/7 and `npm run test:e2e` passes 10/10 in Chromium with the required permissions. Learner reports the neutral shirt and size M in the demo bag, says the brand feels fitting for an aspiring AI Designer, reports visible keyboard focus and an occasional “Skip to content” control, and confirms the larger phone-width shirt image feels more prominent. Learner says the style guide matches the storefront and the studio overview feels consistent with both. |
 
 ## Later
 
