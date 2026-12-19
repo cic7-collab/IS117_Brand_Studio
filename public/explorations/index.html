@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Two exploratory hero directions for Tech-shirt, shown with the same T-shirt and copy."
+    />
+    <title>Tech-shirt — hero directions</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #17191b;
+        background: #f4f1eb;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+      }
+      main {
+        width: min(100% - 2rem, 72rem);
+        margin: 0 auto;
+        padding: 4rem 0;
+      }
+      .eyebrow {
+        margin: 0 0 0.75rem;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+      h1 {
+        max-width: 14ch;
+        margin: 0;
+        font-size: clamp(2.5rem, 7vw, 5.5rem);
+        line-height: 0.98;
+        letter-spacing: -0.055em;
+      }
+      .intro {
+        max-width: 58ch;
+        margin: 1.5rem 0 2.5rem;
+        color: #45484b;
+        font-size: 1.1rem;
+        line-height: 1.6;
+      }
+      .directions {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+      }
+      .preview-pair {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+        margin-bottom: 1rem;
+      }
+      .preview-card {
+        min-width: 0;
+        overflow: hidden;
+        border: 1px solid #bbb8b1;
+        background: #fffdfa;
+      }
+      .preview-label {
+        margin: 0;
+        padding: 0.75rem 1rem;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+      .preview-window {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 1280 / 800;
+        overflow: hidden;
+      }
+      .preview-window iframe {
+        display: block;
+        width: 1280px;
+        height: 800px;
+        border: 0;
+        transform: scale(0.44);
+        transform-origin: top left;
+      }
+      .direction {
+        display: flex;
+        min-height: 16rem;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 1.5rem;
+        border: 1px solid #bbb8b1;
+        background: #fffdfa;
+      }
+      .direction h2 {
+        margin: 0;
+        font-size: 1.6rem;
+      }
+      .direction p {
+        max-width: 34ch;
+        color: #45484b;
+        line-height: 1.55;
+      }
+      .direction a {
+        align-self: flex-start;
+        color: #17191b;
+        font-weight: 700;
+        text-decoration-thickness: 2px;
+        text-underline-offset: 0.25em;
+      }
+      .direction a:focus-visible {
+        outline: 3px solid #b33228;
+        outline-offset: 4px;
+      }
+      .shared-copy {
+        margin-top: 2.5rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid #bbb8b1;
+      }
+      .shared-copy h2 {
+        margin: 0 0 0.75rem;
+        font-size: 1.1rem;
+      }
+      .shared-copy p {
+        margin: 0.35rem 0;
+        line-height: 1.55;
+      }
+      .note {
+        margin-top: 2rem;
+        color: #555;
+        font-size: 0.9rem;
+        line-height: 1.55;
+      }
+      @media (max-width: 42rem) {
+        main {
+          padding-top: 2.5rem;
+        }
+        .directions {
+          grid-template-columns: 1fr;
+        }
+        .preview-pair {
+          grid-template-columns: 1fr;
+        }
+        .preview-window {
+          height: 844px;
+          aspect-ratio: auto;
+        }
+        .preview-window iframe {
+          width: 100%;
+          height: 844px;
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">BRAND-001 / visual comparison</p>
+      <h1>Two ways to show the same idea.</h1>
+      <p class="intro">
+        These are small, reversible hero explorations for Tech-shirt. Both use
+        the same white T-shirt, promise, supporting copy, and action so the
+        comparison focuses on visual direction.
+      </p>
+
+      <div
+        class="preview-pair"
+        role="group"
+        aria-label="Paired responsive previews"
+      >
+        <section class="preview-card" aria-labelledby="modernist-preview-label">
+          <h2 class="preview-label" id="modernist-preview-label">
+            A / Modernist
+          </h2>
+          <div class="preview-window">
+            <iframe
+              src="modernist.html"
+              title="Modernist hero preview"
+            ></iframe>
+          </div>
+        </section>
+        <section
+          class="preview-card"
+          aria-labelledby="postmodernist-preview-label"
+        >
+          <h2 class="preview-label" id="postmodernist-preview-label">
+            B / Postmodernist
+          </h2>
+          <div class="preview-window">
+            <iframe
+              src="postmodernist.html"
+              title="Postmodernist hero preview"
+            ></iframe>
+          </div>
+        </section>
+      </div>
+
+      <div class="directions">
+        <section class="direction" aria-labelledby="modernist-title">
+          <div>
+            <p class="eyebrow">Direction A / Modernist</p>
+            <h2 id="modernist-title">Clear grid. One signal.</h2>
+            <p>
+              Functional hierarchy, an asymmetrical layout, and a single red
+              circle.
+            </p>
+          </div>
+          <a href="modernist.html">Open the modernist preview →</a>
+        </section>
+        <section class="direction" aria-labelledby="postmodernist-title">
+          <div>
+            <p class="eyebrow">Direction B / Postmodernist</p>
+            <h2 id="postmodernist-title">Many paths. Layered type.</h2>
+            <p>
+              A restrained color field and one offset layer keep a sense of
+              experimentation.
+            </p>
+          </div>
+          <a href="postmodernist.html">Open the postmodernist preview →</a>
+        </section>
+      </div>
+
+      <section class="shared-copy" aria-labelledby="copy-title">
+        <h2 id="copy-title">Copy held constant in both previews</h2>
+        <p>
+          <strong>Headline:</strong> Look like you're virtually part of the
+          Tech-industry.
+        </p>
+        <p>
+          <strong>Supporting copy:</strong> For every path into AI design, and
+          every step toward a future where people and AI work together.
+        </p>
+        <p><strong>Action:</strong> Choose your size</p>
+      </section>
+
+      <p class="note">
+        The promise is learner-selected. The headline punctuation, supporting
+        line, and action are AI-drafted for comparison and remain open for your
+        revision. The previews are not the finished storefront.
+      </p>
+    </main>
+  </body>
+</html>
