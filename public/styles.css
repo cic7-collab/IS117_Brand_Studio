@@ -582,6 +582,30 @@ legend {
   font-size: 0.88rem;
 }
 
+.brand-story-copy {
+  max-width: 38rem;
+  margin-top: 0.8rem;
+  color: var(--color-muted);
+  font-size: 0.98rem;
+}
+
+.brand-story-note {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-line);
+}
+
+.brand-story-note h3 {
+  margin-top: 0.8rem;
+  font-size: 1.25rem;
+}
+
+.brand-story-note a {
+  display: inline-block;
+  margin-top: 0.8rem;
+  font-size: 0.76rem;
+}
+
 .future-outcome-form {
   display: grid;
   gap: 0.65rem;
